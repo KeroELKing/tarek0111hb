@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طريق الحياة - Way of Life</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Montserrat:wght@400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- SVG Filter to make logo transparent and dark brown -->
+    <svg width="0" height="0" style="position: absolute; display: block;">
+        <filter id="brown-logo-filter" color-interpolation-filters="sRGB">
+            <feColorMatrix type="matrix" values="
+                0 0 0 0 0.2196
+                0 0 0 0 0.1176
+                0 0 0 0 0.0588
+                -0.333 -0.333 -0.333 1 0
+            " />
+        </filter>
+    </svg>
+
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <img src="profile.jpg" alt="طريق الحياة" class="logo" onerror="this.src='https://via.placeholder.com/150/f6efe6/b98f45?text=Logo'">
+                <div class="logo-ring"></div>
+            </div>
+            
+            <div class="title-container">
+                <h1 class="title-ar">طريق الحياة</h1>
+                <div class="title-en-wrapper">
+                    <i class="fa-solid fa-leaf branch-left"></i>
+                    <h2 class="title-en">WAY OF LIFE</h2>
+                    <i class="fa-solid fa-leaf branch-right"></i>
+                </div>
+            </div>
+
+            <p class="verse">
+                «قَالَ لَهُ يَسُوعُ: أَنَا هُوَ الطَّرِيقُ وَالْحَقُّ وَالْحَيَاةُ»
+                <span>(يوحنا 14: 6)</span>
+            </p>
+            <div class="description-box">
+                <p>✝️ صفحة دينية لنشر تعاليم الكتاب المقدس والإيمان المسيحي</p>
+                <p>📖 آيات • تأملات • أقوال الآباء • السنكسار</p>
+                <p class="author">By / Kerolos F. Maksimous</p>
+            </div>
+        </header>
+
+        <div class="social-title">
+            <h3>تابعنا على منصات السوشيال ميديا :</h3>
+        </div>
+
+        <main class="links-container">
+            <a href="https://www.facebook.com/WayOfLife.EG" class="link-btn facebook" target="_blank">
+                <div class="btn-content">
+                    <div class="icon-wrapper">
+                        <i class="fab fa-facebook-f"></i>
+                    </div>
+                    <span class="btn-text">Facebook</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+            </a>
+
+            <a href="https://www.instagram.com/way.of.life.eg" class="link-btn instagram" target="_blank">
+                <div class="btn-content">
+                    <div class="icon-wrapper">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <span class="btn-text">Instagram</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+            </a>
+
+            <a href="https://whatsapp.com/channel/0029VbDJmTlGE56gD2hKhu0V" class="link-btn whatsapp" target="_blank">
+                <div class="btn-content">
+                    <div class="icon-wrapper">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <span class="btn-text">WhatsApp</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+            </a>
+        </main>
+
+        <footer>
+            <div class="footer-logos">
+                <div class="km-logo-wrapper">
+                    <img src="Kerolos F. Maksimous.png" alt="Kerolos F. Maksimous" class="footer-logo-large">
+                </div>
+            </div>
+            <div class="copyright">
+                <p>Copyright &copy; 2026 Kerolos F. Maksimous</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
